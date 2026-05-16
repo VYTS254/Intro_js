@@ -1,0 +1,1 @@
+console.log("Vitalis Masinde, I'm 20 years old, My favourite language is javascript")
